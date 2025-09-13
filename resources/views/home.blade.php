@@ -1,13 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <title>Probando Laravel 12</title>
-</head>
-<body>
+<x-app title="Home">
     <h1> Probando Laravel 12</h1>
     <x-alerts type="danger" class="p-4">
         <x-slot name="title"> Alerta anashe: </x-slot>
@@ -17,10 +8,5 @@
         <x-slot name="title"> Alerta 2: </x-slot>
         Esta es una alerta del tipo 2
     </x-alert2>
-    <x-alert2 type="success" class="p-4" tag="p">
-        <x-slot name="title"> Parrafo: </x-slot>
-        Esto es un parrafo
-    </x-alert2> 
-    <x-formulario></x-formulario> 
-</body>
-</html>
+    <a class="bg-blue-500 text-white rounded-md p-2 m-5" href="{{ route('posts.index') }}">Lista de posts</a>
+</x-app>

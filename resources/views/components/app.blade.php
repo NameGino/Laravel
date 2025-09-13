@@ -4,9 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Laravel | {{ $title ?? 'Vacio' }}</title>
 </head>
 <body>
-    <h1>Bien {{ $name }} pasaste el formulario</h1>
+
+    {{ $slot }}
+
 </body>
 </html>
